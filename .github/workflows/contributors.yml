@@ -1,0 +1,13 @@
+name: Update Contributors
+on:
+  schedule:
+    - cron: '0 0 * * 0'   # weekly
+  workflow_dispatch:
+jobs:
+  update-contributors:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v2
+      - uses: akhilmhdh/contributors-readme-action@v2.3.6
+        with:
+          repo-token: ${{ secrets.GITHUB_TOKEN }}
