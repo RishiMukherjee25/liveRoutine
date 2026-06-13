@@ -1,17 +1,22 @@
 name: Update Contributors
 on:
   schedule:
-    - cron: '0 0 * * 0'   # weekly
-  workflow_dispatch:
+    - cron: '0 0 * * 0'   # runs weekly
+  workflow_dispatch:       # allows manual trigger
 
 jobs:
   update-contributors:
     runs-on: ubuntu-latest
+    env:
+      FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true   # opt in to Node.js 24
     steps:
-      - uses: actions/checkout@v4
-      - uses: akhilmhdh/contributors-readme-action@v2.4.0
+      - uses: actions/checkout@v4   # latest checkout action
+
+      - name: Update contributors in README
+        uses: akhilmhdh/contributors-readme-action@v2.3.10   # use latest valid release
         with:
           readme_path: README.md
           image_size: 100
           use_username: true
+          columns_per_row: 6
           commit_message: "chore: update contributors"
