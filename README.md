@@ -51,16 +51,10 @@ A responsive, real-time class routine tracker built with **React** and **Tailwin
 *Passionate about creating efficient, user-friendly applications that solve real-world problems.*
 
 ---
-## ✨ Contributors
-
-#### Thanks to all the wonderful contributors 💖
-
-<a href="https://github.com/smalakargh/liveRoutine/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=smalakargh/liveRoutine" />
-</a>
-
----
 ![Contributors](https://img.shields.io/github/contributors/smalakargh/liveRoutine)
+## Contributors ✨
+<!-- CONTRIBUTORS START -->
+<!-- CONTRIBUTORS END -->
 
 
 
