@@ -60,6 +60,9 @@ A responsive, real-time class routine tracker built with **React** and **Tailwin
 </a>
 
 ---
+![Contributors](https://img.shields.io/github/contributors/smalakargh/liveRoutine)
+
+
 
 ## 📞 Support & Community
 
