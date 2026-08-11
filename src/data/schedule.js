@@ -1,7 +1,6 @@
 export const schedule = {
   Monday: [
     { start: "09:00", end: "12:20", subject: "OOP Lab", code: "", teacher: "MR, Avik, Pratyusha", room: "4003", type: "lab" },
-    { start: "12:20", end: "13:10", subject: "No Class", type: "break" },
     { start: "13:10", end: "14:00", subject: "Break", type: "break" },
     { start: "14:00", end: "15:40", subject: "Ind. Mangt", code: "", teacher: "VF1", room: "6002", type: "class" },
   ],
