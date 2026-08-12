@@ -13,7 +13,7 @@ export default function FullRoutineViewer({ schedule }) {
   
   // Initialize attendance hook
   const { markAttendance, getStatus, getSubjectAttendanceCount } = useAttendance();
-  const [currentDate] = useState(new Date().toISOString().split("T")[0]);
+  const [currentDate] = useState(new Date().toLocaleDateString("en-IN"));
 
   const Dialog = () => {
     setOpen((prev) => !prev);
